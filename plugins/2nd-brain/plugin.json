@@ -1,6 +1,6 @@
 {
   "name": "2nd-brain",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Always-on Second Brain memory rules and MCP server configuration for Antigravity (AGY).",
   "author": "breakersun",
   "repository": "https://github.com/breakersun/agy-plugins"
